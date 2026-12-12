@@ -151,6 +151,11 @@
     "regalosTitulo": "Mesa de regalos",
     "regalosTexto": "Para su comodidad, recibiremos el obsequio en sobre cerrado."
   },
+  "boletos": {
+    "evento": "DEMO",
+    "titulo": "Pase de entrada",
+    "reservado": "Reservado para"
+  },
   "confirmacion": {
     "frase": "Los mejores momentos de la vida <br> merecen ser compartidos",
     "agradecimiento": "¡Gracias por acompañarnos!",

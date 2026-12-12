@@ -1005,3 +1005,68 @@ footer a {
 .calendar-btn:active {
   transform: scale(0.97);
 }
+
+/* ===== PASE (boletos digitales): boleto negro con talón dorado. Solo aparece cuando el link trae ?id=CODIGO ===== */
+.pase[hidden],
+.pase:not([data-estado="listo"]) .pase-reservado {
+  display: none;
+}
+.pase {
+  width: min(100% - 2.5rem, 320px);
+  margin: 1rem auto 4rem;
+  text-align: center;
+}
+.pase * {
+  box-sizing: border-box;
+}
+.pase p {
+  margin: 0;
+  padding: 0;
+  letter-spacing: normal;
+  text-transform: none;
+}
+.pase .pase-nombre {
+  line-height: 1.15;
+  overflow-wrap: anywhere;
+  text-wrap: balance;
+}
+.pase {
+  filter: drop-shadow(0 12px 18px rgba(36, 36, 36, 0.28));
+}
+.pase-tarjeta {
+  --talon: 62px;
+  padding-top: 2rem;
+  background: var(--bg-footer);
+  color: var(--white);
+  font-family: var(--font-PT-serif);
+  -webkit-mask:
+    radial-gradient(circle at 0 calc(100% - var(--talon)), #0000 11px, #000 11.5px) 0 0 / 51% 100% no-repeat,
+    radial-gradient(circle at 100% calc(100% - var(--talon)), #0000 11px, #000 11.5px) 100% 0 / 51% 100% no-repeat;
+  mask:
+    radial-gradient(circle at 0 calc(100% - var(--talon)), #0000 11px, #000 11.5px) 0 0 / 51% 100% no-repeat,
+    radial-gradient(circle at 100% calc(100% - var(--talon)), #0000 11px, #000 11.5px) 100% 0 / 51% 100% no-repeat;
+}
+.pase .pase-titulo {
+  font-size: 1.15rem;
+  color: var(--bg-dorado-2);
+}
+.pase .pase-reservado {
+  margin-top: 1.1rem;
+  font-size: 0.95rem;
+}
+.pase .pase-nombre {
+  padding: 0 1.2rem 1.8rem;
+  font-family: var(--font-great-vibes);
+  font-size: 2.5rem;
+  color: var(--bg-dorado-1);
+}
+.pase .pase-lugares {
+  display: grid;
+  place-items: center;
+  min-height: var(--talon);
+  padding: 0.4rem 1.2rem;
+  background: var(--bg-gradient);
+  border-top: 2px dashed var(--bg-footer);
+  font-weight: 700;
+  color: var(--bg-footer);
+}
