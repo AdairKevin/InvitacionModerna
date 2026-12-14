@@ -2,33 +2,35 @@
         AUDIO
 --------------------------*/
 .box-audio {
-  height: 10px;
-  background-color: var(--gray);
-  width: 87px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  height: 26px;
   position: fixed;
   z-index: 999;
-  top: 150;
-  right: -14px;
-  padding: 0.5rem 1rem;
+  right: 0;
+  padding: 0 1rem;
+  border: none;
   border-radius: 1rem 0 0 1rem;
+  background-color: var(--gray);
+  color: #fff;
+  font-family: inherit;
+  font-size: 0.8rem;
   opacity: 0.8;
+  cursor: pointer;
 }
 
-.play-music {
-  display: -webkit-box;
-  display: flex;
+/* Amplía la zona que se puede tocar sin cambiar el tamaño del botón */
+.box-audio::after {
+  content: "";
   position: absolute;
-  top: 4px;
+  inset: -10px 0;
 }
 
 .music-animation {
-  display: -webkit-box;
   display: flex;
-  margin-right: 10px;
-  -webkit-box-align: end;
   align-items: flex-end;
-  position: relative;
-  top: -2px;
+  height: 14px;
 }
 
 .music-animation.on .bar {
@@ -54,21 +56,6 @@
 .music-animation.on .bar5 {
   -webkit-animation-delay: 0.4s;
   animation-delay: 0.4s;
-}
-
-.music-toggle {
-  cursor: pointer;
-  font-size: 20px;
-  position: relative;
-}
-
-.music-toggle a {
-  color: #fff;
-  font-size: 0.8rem;
-}
-
-.music-toggle:hover:after {
-  width: 100%;
 }
 
 .bar {
